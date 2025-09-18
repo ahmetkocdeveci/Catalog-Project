@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+  color: white;
+  background-color: black;
+}
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 27px 25px;
+  position: relative;
+  z-index: 2;
+}
+.hero .text {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+.contacts-list li {
+  font-size: 48px;
+
+  border-bottom: 1px solid white;
+  padding-left: 165px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.contacts-list li:first-child {
+  border-top: 1px solid white;
+}
+.contacts-list a {
+  color: white;
+  text-decoration: none;
+}
+.contacts-list span {
+  font-size: 24px;
+}
+footer {
+  display: flex;
+  margin-top: 66px;
+  margin-bottom: 77px;
+}
+.footer-1 {
+  flex: 1;
+  font-size: 16px;
+  color: gray;
+  margin-left: 143px;
+}
+.footer-2 {
+  display: flex;
+  gap: 25px;
+}
+.footer-2 a {
+  color: white;
+}
+.footer-2 span {
+  cursor: pointer;
+  margin-right: 150px;
+}
+.footer-2:last-child {
+  margin-right: 25px;
+}
